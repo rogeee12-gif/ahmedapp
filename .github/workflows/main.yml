@@ -28,7 +28,7 @@ jobs:
 
       - name: Build apk
         shell: bash
-        run: yes | buildozer -v android debug 2>&1 | tee build.log
+        run:  | buildozer -v android debug 2>&1 | tee build.log
 
       - name: Upload log
         if: failure()
