@@ -12,8 +12,11 @@ android.api = 33
 android.minapi = 26
 android.ndk = 25b
 android.archs = arm64-v8a
+android.accept_sdk_license = True
 android.permissions = INTERNET,FOREGROUND_SERVICE,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED
 services = HZAlert:service.py:foreground
+p4a.branch = v2024.01.21
 
 [buildozer]
-log_level = 1
+log_level = 2
+warn_on_root = 1
