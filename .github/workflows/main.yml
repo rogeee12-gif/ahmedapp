@@ -17,6 +17,9 @@ jobs:
       - name: Install buildozer
         run: pip install --upgrade pip buildozer cython==0.29.36 virtualenv
       - name: Build apk
+        env:
+          JAVA_HOME: /usr/lib/jvm/java-17-openjdk-amd64
+          PATH: /usr/lib/jvm/java-17-openjdk-amd64/bin:/usr/local/bin:/usr/bin:/bin
         run: yes | buildozer android debug
       - name: Upload apk
         uses: actions/upload-artifact@v4
