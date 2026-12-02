@@ -1,0 +1,14 @@
+{
+  "api_football_key": "",
+  "oddspapi_key": "",
+  "odds_api_base_url": "",
+  "odds_api_market": "halftime",
+  "selected_platforms": [
+    "Tipico",
+    "Tipwin"
+  ],
+  "poll_interval_seconds": 30,
+  "demo_mode": true,
+  "show_diagnostics": false,
+  "language": "en"
+}
