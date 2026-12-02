@@ -11,8 +11,8 @@ fullscreen = 0
 android.api = 35
 android.minapi = 26
 android.archs = arm64-v8a
-android.permissions = INTERNET,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED
-services = HZAlert:service.py:foreground:sticky:foregroundServiceType=dataSync
+android.permissions = INTERNET,FOREGROUND_SERVICE,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED
+services = HZAlert:service.py:foreground
 
 [buildozer]
-log_level = 2
+log_level = 1
