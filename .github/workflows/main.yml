@@ -28,7 +28,9 @@ jobs:
 
       - name: Build apk
         shell: bash
-        run:  | buildozer -v android debug 2>&1 | tee build.log
+        run: |
+          set -o pipefail
+          buildozer -v android debug 2>&1 | tee build.log
 
       - name: Upload log
         if: failure()
@@ -38,6 +40,7 @@ jobs:
           path: build.log
 
       - name: Upload apk
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: apk
